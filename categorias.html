@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ThingGo App</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+    />
+    <link rel="stylesheet" href="./assets/css/categorias.css" />
+    <script
+      src="https://kit.fontawesome.com/f22f59d171.js"
+      crossorigin="anonymous"
+    ></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark py-3">
+      <div class="container-fluid">
+        <!-- Logo -->
+        <a
+          class="navbar-brand d-flex align-items-center me-3"
+          href="index.html"
+        >
+          <img
+            src="./assets/img/thinggov_verde.svg"
+            alt="Logo Thinggo"
+            width="100"
+          />
+        </a>
+
+        <!-- Botón hamburguesa -->
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarContent"
+          aria-controls="navbarContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Contenido -->
+        <div
+          class="collapse navbar-collapse justify-content-between"
+          id="navbarContent"
+        >
+          <!-- Enlaces de navegación -->
+          <ul
+            class="navbar-nav mb-2 mb-lg-0 d-flex align-items-lg-center gap-lg-3"
+          >
+            <li class="nav-item">
+              <a class="nav-link text-success fw-semibold" href="./index.html"
+                >Inicio</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-success fw-semibold" href="./quienes_somos.html"
+                >¿Quiénes somos?</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-success fw-semibold" href="./Contacto.html">Contacto</a>
+            </li>
+          </ul>
+
+          <!-- Derecha: barra de búsqueda + botones -->
+          <div class="d-flex align-items-center gap-3">
+            <!-- Barra de búsqueda -->
+            <form class="d-flex" style="width: 20vw; min-width: 150px">
+              <input
+                class="form-control rounded-pill px-4"
+                type="search"
+                placeholder="Buscar"
+                aria-label="Buscar"
+              />
+            </form>
+            <!-- Botones -->
+            <!-- Botones en tu navbar -->
+            <div class="d-flex align-items-center gap-3">
+              <a
+                id="loginBtn"
+                href="./inicio_002.html"
+                class="text-success text-decoration-none"
+                >Iniciar sesión</a
+              >
+              <a
+                id="registerBtn"
+                href="register.html"
+                class="btn btn-success rounded-pill px-3"
+                >Crear cuenta</a
+              >
+              <span id="welcomeUser" class="text-success d-none"
+                >¡Bienvenido!</span
+              >
+              <button
+                id="logoutBtn"
+                class="btn btn-outline-success rounded-pill px-3 d-none"
+              >
+                Cerrar sesión
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Submenú de navegación fijo bajo la barra principal -->
+    <div
+      class="submenu-nav bg-dark border-top border-secondary py-2 px-3 text-center"
+    >
+      <div class="submenu-container">
+        <a href="./categorias.html" class="submenu-link">Artículos</a>
+        <a href="#" class="submenu-link">Servicios</a>
+        <a href="#" class="submenu-link">Populares</a>
+        <a href="#" class="submenu-link">Ventas</a>
+        <a href="#" class="submenu-link">Anuncia</a>
+      </div>
+    </div>
+
+    <div class="contenedor">
+  <!-- Columna de Filtros -->
+<aside class="columna-filtros">
+  <h2 class="filtro-titulo">POKEMON</h2>
+  <p class="filtro-resultados">Resultados (330)</p>
+
+  <section class="filtro-seccion">
+    <details open>
+      <summary>
+        <span class="icono"><!-- icono envío casa SVG --></span>
+        Tipo de Entrega
+      </summary>
+      <div class="filtro-contenido">
+        <label class="checkbox-envio">
+          <input type="checkbox">
+          Envío a domicilio
+          <span class="badge-gratis">Gratis</span>
+        </label>
+        <button class="pill">Llega mañana</button>
+      </div>
+    </details>
+  </section>
+
+  <section class="filtro-seccion">
+    <details open>
+      <summary>Retiro en un punto</summary>
+      <div class="filtro-contenido">
+        <button class="pill-outline">Retira mañana</button>
+      </div>
+    </details>
+  </section>
+
+  <section class="filtro-seccion">
+    <details open>
+      <summary>Categoría</summary>
+      <div class="filtro-contenido">
+        <button class="pill-outline">Niños y juguetería</button>
+        <button class="pill-outline">Belleza, higiene y salud</button>
+        <button class="pill-outline">Decohogar</button>
+      </div>
+    </details>
+  </section>
+
+  <section class="filtro-seccion">
+    <details open>
+      <summary>Precio</summary>
+      <div class="filtro-contenido">
+        <label><input type="checkbox"> Hasta $10.000</label>
+        <label><input type="checkbox"> $10.000 – $20.000</label>
+        <label><input type="checkbox"> $20.000 – $40.000</label>
+        <!-- … -->
+      </div>
+    </details>
+  </section>
+</aside>
+
+
+<main class="columna-resultados">
+  <!-- Cabecera: Título + Ordenar + Paginación -->
+  <div class="header-resultados">
+    <div class="header-left">
+      <h2>Resultados</h2>
+      <span class="total">330</span>
+    </div>
+    <div class="header-right">
+      <label for="orden">Ordenar por:</label>
+      <select id="orden">
+        <option>Recomendados</option>
+        <option>Precio: más bajo</option>
+        <option>Precio: más alto</option>
+        <option>Más vendidos</option>
+      </select>
+      <!-- Paginación simple -->
+      <nav class="paginacion">
+        <button class="prev">&lt;</button>
+        <button class="page active">1</button>
+        <button class="page">2</button>
+        <button class="page">3</button>
+        <span>…</span>
+        <button class="page">7</button>
+        <button class="next">&gt;</button>
+      </nav>
+    </div>
+  </div>
+
+  <!-- Grid de productos -->
+  <div class="grid-productos">
+    <div class="producto">
+      <span class="envio-gratis">Envío gratis</span>
+      <img src="./assets/img/fondo_naturaleza_2.jpg" alt="Producto">
+      <p class="marca">POKEMON</p>
+      <h4>Cartas Tcg Prismatic Evolutions Elite Trainer Box Español</h4>
+      <div class="precio">
+        <span class="actual">$59.990</span>
+        <span class="antes">$99.990</span>
+        <span class="descuento">-40%</span>
+      </div>
+      <div class="detalle-envio">
+        <span class="llega">Llega mañana</span>
+        <span class="retira">Retira mañana</span>
+      </div>
+    </div>
+<div class="producto">
+      <span class="envio-gratis">Envío gratis</span>
+      <img src="./assets/img/fondo_naturaleza_2.jpg" alt="Producto">
+      <p class="marca">POKEMON</p>
+      <h4>Cartas Tcg Prismatic Evolutions Elite Trainer Box Español</h4>
+      <div class="precio">
+        <span class="actual">$59.990</span>
+        <span class="antes">$99.990</span>
+        <span class="descuento">-40%</span>
+      </div>
+      <div class="detalle-envio">
+        <span class="llega">Llega mañana</span>
+        <span class="retira">Retira mañana</span>
+      </div>
+    </div>
+    <div class="producto">
+      <span class="envio-gratis">Envío gratis</span>
+      <img src="./assets/img/fondo_naturaleza_2.jpg" alt="Producto">
+      <p class="marca">POKEMON</p>
+      <h4>Cartas Tcg Prismatic Evolutions Elite Trainer Box Español</h4>
+      <div class="precio">
+        <span class="actual">$59.990</span>
+        <span class="antes">$99.990</span>
+        <span class="descuento">-40%</span>
+      </div>
+      <div class="detalle-envio">
+        <span class="llega">Llega mañana</span>
+        <span class="retira">Retira mañana</span>
+      </div>
+    </div>
+    <!-- Repite .producto para cada tarjeta -->
+    <!-- ... -->
+  </div>
+</main>
+
+  <!-- Columna Derecha -->
+  <aside class="columna-derecha">
+    <h3>Explorar por categoría</h3>
+    <ul>
+      <li><a href="#">Laptops</a></li>
+      <li><a href="#">Herramientas</a></li>
+      <li><a href="#">Libros</a></li>
+      <li><a href="#">Cocina</a></li>
+    </ul>
+
+    <h3>Populares</h3>
+    <div class="producto-popular">
+      <img src="./assets/img/imagen_ejemplo_zelda.jpg" alt="Popular 1">
+      <p>$26 - Vaso térmico</p>
+    </div>
+    <div class="producto-popular">
+      <img src="./assets/img/imagen_ejemplo_zelda.jpg" alt="Popular 2">
+      <p>$99 - Almohada ergonómica</p>
+    </div>
+  </aside>
+</div>
+    <footer class="main-footer">
+      <div class="footer-content">
+        <div class="footer-section logo-section">
+          <img src="./assets/img/thinggov_verde.svg" alt="ThingGo Logo" />
+          <p>Comparte. Ahorra. Reutiliza.</p>
+        </div>
+
+        <div class="footer-section links-section">
+          <h4>Enlaces útiles</h4>
+          <ul>
+            <li><a href="./007_terminos y condiciones.html">Términos y condiciones</a></li>
+            <li><a href="#">Aviso de privacidad</a></li>
+            <li><a href="./quienes_somos.html">Sobre ThingGo</a></li>
+            <li><a href="#">Centro de ayuda</a></li>
+            <li><a href="#">Cómo funciona</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section contact-section">
+          <h4>Contacto</h4>
+          <p>Email: contacto@thinggo.cl</p>
+          <p>WhatsApp: +56 9 1234 5678</p>
+        </div>
+
+        <div class="footer-section social-section">
+          <h4>Síguenos</h4>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-x-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 ThingGo. Todos los derechos reservados.</p>
+      </div>
+    </footer>
+    </body>
+    </html>

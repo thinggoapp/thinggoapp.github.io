@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ThingGo App</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+    />
+    <link rel="stylesheet" href="./assets/css/007_terminos_y_condiciones.css" />
+    <script
+      src="https://kit.fontawesome.com/f22f59d171.js"
+      crossorigin="anonymous"
+    ></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark py-3">
+      <div class="container-fluid">
+        <!-- Logo -->
+        <a
+          class="navbar-brand d-flex align-items-center me-3"
+          href="index.html"
+        >
+          <img
+            src="./assets/img/thinggov_verde.svg"
+            alt="Logo Thinggo"
+            width="100"
+          />
+        </a>
+
+        <!-- Botón hamburguesa -->
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarContent"
+          aria-controls="navbarContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Contenido -->
+        <div
+          class="collapse navbar-collapse justify-content-between"
+          id="navbarContent"
+        >
+          <!-- Enlaces de navegación -->
+          <ul
+            class="navbar-nav mb-2 mb-lg-0 d-flex align-items-lg-center gap-lg-3"
+          >
+            <li class="nav-item">
+              <a class="nav-link text-success fw-semibold" href="./index.html"
+                >Inicio</a
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link text-success fw-semibold"
+                href="./quienes_somos.html"
+                >¿Quiénes somos?</a
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link text-success fw-semibold"
+                href="./Contacto.html"
+                >Contacto</a
+              >
+            </li>
+          </ul>
+
+          <!-- Derecha: barra de búsqueda + botones -->
+          <div class="d-flex align-items-center gap-3">
+            <!-- Barra de búsqueda -->
+            <form class="d-flex" style="width: 20vw; min-width: 150px">
+              <input
+                class="form-control rounded-pill px-4"
+                type="search"
+                placeholder="Buscar"
+                aria-label="Buscar"
+              />
+            </form>
+            <!-- Botones -->
+            <!-- Botones en tu navbar -->
+            <div class="d-flex align-items-center gap-3">
+              <a
+                id="loginBtn"
+                href="./inicio_002.html"
+                class="text-success text-decoration-none"
+                >Iniciar sesión</a
+              >
+              <a
+                id="registerBtn"
+                href="register.html"
+                class="btn btn-success rounded-pill px-3"
+                >Crear cuenta</a
+              >
+              <span id="welcomeUser" class="text-success d-none"
+                >¡Bienvenido!</span
+              >
+              <button
+                id="logoutBtn"
+                class="btn btn-outline-success rounded-pill px-3 d-none"
+              >
+                Cerrar sesión
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Submenú de navegación fijo bajo la barra principal -->
+    <div
+      class="submenu-nav bg-dark border-top border-secondary py-2 px-3 text-center"
+    >
+      <div class="submenu-container">
+        <a href="./categorias.html" class="submenu-link">Artículos</a>
+        <a href="#" class="submenu-link">Servicios</a>
+        <a href="#" class="submenu-link">Populares</a>
+        <a href="#" class="submenu-link">Ventas</a>
+        <a href="#" class="submenu-link">Anuncia</a>
+      </div>
+    </div>
+    <main class="main-contenido">
+      <h1 class="page-title">Términos y condiciones de uso del sitio</h1>
+
+      <div class="card-terms">
+        <p class="version">
+          Versión vigente:
+          <time datetime="2025-07-21">21 de Julio, 2025</time>.
+        </p>
+
+        <h2 class="subtitle">Resumen de términos y condiciones</h2>
+
+        <ol>
+          <li>
+            <h4>ThingGo</h4>
+            <p>
+              ThingGo SpA es una empresa de base tecnológica chilena cuyo
+              propósito es facilitar el acceso colaborativo a bienes de uso
+              ocasional mediante una plataforma digital que promueve el arriendo
+              temporal, el préstamo y el intercambio entre personas naturales,
+              bajo un modelo peer-to-peer (P2P). La operación de ThingGo se
+              fundamenta en principios de sostenibilidad, eficiencia de recursos
+              y confianza entre usuarios.
+            </p>
+            <p>
+              ThingGo no ofrece productos propios ni actúa como proveedor
+              directo de bienes: su función principal es proveer el entorno
+              digital, operativo y normativo necesario para que personas
+              usuarias puedan publicar objetos de su propiedad —tales como
+              herramientas, artículos deportivos, electrónicos, entre otros— y
+              que otras personas los puedan solicitar en arriendo u otras formas
+              de uso temporal.
+            </p>
+            <p>
+              El sitio web y la aplicación móvil de ThingGo permiten gestionar
+              publicaciones, solicitudes de arriendo, pagos, garantías y
+              validación de identidades mediante una interfaz intuitiva, segura
+              y basada en la trazabilidad de cada transacción. ThingGo puede,
+              además, incorporar servicios complementarios como mecanismos de
+              reputación, filtros inteligentes de búsqueda, seguros asociados o
+              convenios con terceros aliados que fortalezcan la experiencia del
+              usuario.
+            </p>
+            <p>
+              Todo uso de la plataforma implica la aceptación expresa de los
+              presentes Términos y Condiciones, los cuales son obligatorios para
+              todas las personas registradas.
+            </p>
+          </li>
+          <li>
+            <h4>Términos y Condiciones</h4>
+            <p>
+              Los presentes Términos y Condiciones constituyen un contrato
+              legalmente vinculante entre ThingGo SpA y cada persona que se
+              registre, publique productos, arriende o utilice cualquier
+              funcionalidad ofrecida en la plataforma. En adelante, se entenderá
+              como “Persona Usuaria” a cualquier individuo que haya aceptado
+              este contrato mediante su registro en la plataforma y utilice los
+              servicios de ThingGo.
+            </p>
+            <p>
+              Este documento establece los derechos, obligaciones,
+              responsabilidades y limitaciones de las partes involucradas en el
+              uso del sitio web www.thinggo.cl y/o cualquier aplicación móvil o
+              canal oficial asociado a ThingGo.
+            </p>
+            <p>
+              El uso continuado de la plataforma, aun después de actualizaciones
+              o modificaciones, implica la aceptación de los términos vigentes.
+              ThingGo se reserva el derecho de modificar los presentes Términos
+              y Condiciones en cualquier momento, siempre con un aviso previo de
+              al menos 10 días corridos antes de que los cambios entren en
+              vigor. Dicho aviso será publicado en la plataforma y/o notificado
+              mediante los canales de comunicación oficiales registrados por el
+              usuario.
+            </p>
+            <p>
+              Los cambios no afectarán aquellas operaciones que hayan sido
+              iniciadas o finalizadas antes de su entrada en vigencia. No
+              obstante, será responsabilidad exclusiva de la Persona Usuaria
+              revisar periódicamente esta sección para estar al tanto de los
+              términos actualizados.
+            </p>
+            <p>
+              Las Personas Usuarias que no mantengan obligaciones pendientes con
+              otros usuarios ni con la plataforma podrán solicitar el cierre de
+              su cuenta en cualquier momento, y con ello dar por finalizada la
+              relación contractual con ThingGo, sin perjuicio de posibles
+              acciones de verificación, reembolso o auditoría en curso.
+            </p>
+          </li>
+          <li>
+            <h4>Capacidad Legal</h4>
+            <p>
+              El uso de la plataforma ThingGo está reservado exclusivamente para
+              personas naturales mayores de 18 años que tengan plena capacidad
+              jurídica para contratar, conforme a la legislación chilena
+              vigente. No podrán registrarse ni utilizar los servicios de la
+              plataforma personas menores de edad, personas que hayan sido
+              inhabilitadas por ThingGo previamente, ni quienes actúen en
+              representación de terceros sin el debido mandato legal.
+            </p>
+            <p>
+              En caso de que una Persona Usuaria actúe en representación de una
+              empresa, organización o tercero, deberá contar con las facultades
+              legales suficientes para obligarla en los términos establecidos en
+              el presente documento. ThingGo podrá, en cualquier momento,
+              solicitar documentos que respalden dicha representación, y en caso
+              de no ser entregados, suspender temporal o permanentemente la
+              cuenta involucrada.
+            </p>
+            <p>
+              Asimismo, ThingGo podrá restringir, suspender o cancelar cuentas
+              en caso de detectar prácticas fraudulentas, uso indebido de los
+              servicios, comportamiento que atente contra la buena fe
+              contractual, o cualquier otro que infrinja los presentes Términos
+              y Condiciones o la normativa legal aplicable.
+            </p>
+          </li>
+          <li>
+            <h4>Registro de Cuenta y Responsabilidades del Usuario</h4>
+            <p>
+              Para utilizar los servicios ofrecidos por ThingGo, las personas
+              interesadas deberán completar el proceso de registro
+              proporcionando información veraz, actualizada y completa en todos
+              los campos obligatorios del formulario de inscripción. Esta
+              información podrá incluir nombre completo, número de
+              identificación (RUT), correo electrónico, dirección, número
+              telefónico y otra información que ThingGo estime necesaria para la
+              operación segura de la plataforma.
+            </p>
+            <p>Al registrarse, la Persona Usuaria asume el compromiso de:</p>
+            <ul>
+              <li>
+                Mantener la confidencialidad y seguridad de su contraseña.
+              </li>
+              <li>No compartir su cuenta con terceros.</li>
+              <li>Actualizar sus datos personales cuando estos cambien.</li>
+              <li>
+                Reportar a ThingGo de inmediato cualquier uso no autorizado de
+                su cuenta.
+              </li>
+            </ul>
+            <p></p>
+            <p>
+              La cuenta es personal, única e intransferible. En ningún caso
+              podrá ser vendida, cedida ni prestada a otra persona. Las
+              actividades realizadas desde una cuenta se considerarán ejecutadas
+              por su titular registrado, quien asumirá plena responsabilidad por
+              sus consecuencias legales, contractuales y/o económicas.
+            </p>
+            <p>
+              ThingGo podrá, a su exclusivo criterio, suspender o eliminar
+              cuentas que incurran en comportamiento sospechoso, conductas
+              engañosas, falsificación de datos, duplicación de perfiles o
+              cualquier otra acción que vulnere los principios de confianza,
+              trazabilidad y seguridad que sustentan el modelo ThingGo.
+            </p>
+            <p>
+              En caso de sospechas fundadas, ThingGo también podrá solicitar
+              información adicional para verificar la identidad o veracidad de
+              las publicaciones, así como bloquear temporalmente ciertas
+              funciones hasta completar la validación correspondiente.
+            </p>
+          </li>
+          <li>
+            <h4>Rol de ThingGo como Intermediario</h4>
+            <p>
+              ThingGo actúa como intermediario digital neutral entre personas
+              que desean ofrecer objetos en arriendo y personas que desean
+              acceder a ellos de forma temporal. En ningún caso ThingGo es
+              propietario de los productos publicados ni participa en la
+              negociación directa entre las partes sobre las condiciones
+              particulares del arriendo, más allá de facilitar herramientas
+              tecnológicas que permiten su gestión segura y trazable.
+            </p>
+            <p>El rol de ThingGo incluye:</p>
+            <ul>
+              <li>
+                Facilitar la publicación, visualización, búsqueda y reserva de
+                objetos.
+              </li>
+              <li>
+                Intermediar el flujo de pago entre arrendatario y arrendador.
+              </li>
+              <li>
+                Implementar herramientas de verificación de identidad y
+                reputación.
+              </li>
+              <li>
+                Coordinar mecanismos de garantía, devolución y resolución de
+                incidentes.
+              </li>
+              <li>
+                Moderar publicaciones y eliminar aquellas que incumplan estos
+                Términos y Condiciones, presenten inconsistencias, datos falsos,
+                imágenes inapropiadas o productos prohibidos.
+              </li>
+            </ul>
+            <p></p>
+            <p>
+              ThingGo se reserva el derecho de establecer filtros automáticos o
+              manuales sobre la calidad y legalidad de las publicaciones, con el
+              fin de proteger a las personas usuarias y asegurar una experiencia
+              responsable, ética y segura en el uso de la plataforma.
+            </p>
+            <p>
+              En caso de disputas entre usuarios, ThingGo podrá actuar como
+              mediador no vinculante, proponiendo soluciones basadas en
+              criterios de proporcionalidad, antecedentes registrados en la
+              plataforma, y las políticas de garantía y devolución definidas.
+            </p>
+          </li>
+          <li>
+            <h4>Comisiones y Tarifas</h4>
+            <p>
+              Por el uso de la plataforma y sus servicios asociados, ThingGo
+              cobra una comisión porcentual sobre cada transacción exitosa de
+              arriendo. Esta comisión se calcula sobre el monto total acordado
+              por el arriendo del objeto, y se descuenta automáticamente al
+              momento de realizar el pago.
+            </p>
+            <p>
+              La tarifa estándar de ThingGo será de entre 10% y 15%, dependiendo
+              del tipo de objeto, duración del arriendo y condiciones
+              promocionales activas en la plataforma. ThingGo se reserva el
+              derecho de modificar las comisiones, previo aviso a los usuarios
+              con una anticipación no inferior a 10 días corridos.
+            </p>
+            <p>Los fondos recaudados por comisiones se destinan a:</p>
+            <ul>
+              <li>
+                El mantenimiento y mejora continua de la plataforma digital.
+              </li>
+              <li>Costos de soporte al cliente, validación y monitoreo.</li>
+              <li>
+                Sistemas de reputación, trazabilidad y gestión de garantías.
+              </li>
+              <li>Acciones de promoción y difusión del servicio.</li>
+            </ul>
+            <p></p>
+            <p>
+              Las tarifas por transacción se reflejarán en el detalle de cada
+              operación, visible para ambas partes (arrendador y arrendatario)
+              antes de confirmar el pago. La aceptación de una transacción
+              implica la aceptación del cobro de la comisión correspondiente.
+            </p>
+
+            <p>
+              En caso de anulación o devolución completa del arriendo, la
+              comisión podrá ser reversada o retenida parcialmente, conforme a
+              las políticas de resolución de incidentes de ThingGo.
+            </p>
+          </li>
+          <li>
+            <h4>Garantías y Resolución de Incidentes</h4>
+            <p>
+              ThingGo permite a los arrendadores establecer una garantía
+              monetaria asociada a cada publicación. Esta garantía tiene como
+              fin cubrir daños, pérdidas o incumplimientos en la devolución del
+              objeto arrendado.
+            </p>
+            <p>
+              La garantía será retenida de manera temporal al momento de
+              concretarse la transacción, y será devuelta al arrendatario una
+              vez que se verifique la devolución del objeto en condiciones
+              adecuadas.
+            </p>
+            <p>
+              En caso de daño parcial o deterioro, el arrendador podrá solicitar
+              la retención de una parte proporcional de la garantía, de acuerdo
+              con la magnitud del perjuicio. Por ejemplo: si se arrienda una
+              cámara fotográfica y solo se pierde la tapa del lente, se
+              descontará únicamente el valor estimado de esa pieza.
+            </p>
+            <p>
+              ThingGo actuará como intermediario en el proceso de resolución de
+              conflictos, siempre buscando una solución justa, proporcional y
+              basada en evidencia. Los usuarios se comprometen a colaborar en
+              buena fe entregando fotos, pruebas u otra información relevante.
+            </p>
+          </li>
+
+          <li>
+            <h4>Tratamiento de Datos Personales</h4>
+            <p>
+              ThingGo recopila y almacena los datos personales entregados por
+              las personas usuarias con el único fin de garantizar el correcto
+              funcionamiento de la plataforma. Esto incluye, pero no se limita
+              a: nombre completo, RUT, correo electrónico, número telefónico,
+              dirección, historial de publicaciones y comportamiento en la
+              plataforma.
+            </p>
+            <p>
+              Estos datos son utilizados para procesos de verificación de
+              identidad, validación de publicaciones, contacto entre partes y
+              soporte operativo. En ningún caso serán vendidos ni cedidos a
+              terceros sin autorización expresa, salvo requerimiento legal o
+              judicial.
+            </p>
+            <p>
+              ThingGo implementa medidas técnicas y administrativas razonables
+              para proteger la información personal de accesos no autorizados,
+              pérdida o filtración.
+            </p>
+            <p>
+              Las personas usuarias podrán solicitar en cualquier momento la
+              rectificación, actualización o eliminación de sus datos, según lo
+              establecido por la Ley N.º 19.628 sobre protección de la vida
+              privada en Chile.
+            </p>
+          </li>
+          <li>
+            <h4>Sanciones</h4>
+            <p>
+              En caso de que una Persona Usuaria infrinja la ley, los presentes
+              Términos y Condiciones, o incurra en conductas que afecten la
+              confianza del ecosistema de ThingGo, la plataforma podrá aplicar
+              medidas como advertencias, suspensiones temporales o la
+              inhabilitación definitiva de su cuenta.
+            </p>
+            <p>
+              Entre las causales de sanción se incluyen, pero no se limitan a:
+              fraude, uso malicioso del sistema, manipulación de garantías,
+              suplantación de identidad, publicaciones engañosas o reincidencia
+              en reclamos justificados.
+            </p>
+            <p>
+              La aplicación de sanciones se realizará de forma proporcional, y
+              podrá incluir retención de fondos, bloqueo de objetos publicados o
+              restricción de funcionalidades.
+            </p>
+          </li>
+
+          <li>
+            <h4>Propiedad Intelectual</h4>
+            <p>
+              Todo el contenido visual, textual y funcional de la plataforma
+              ThingGo —incluyendo logotipo, interfaz, software, diseño gráfico,
+              bases de datos, código fuente y documentación— es propiedad de
+              ThingGo SpA o cuenta con licencias válidas para su uso.
+            </p>
+            <p>
+              Queda prohibido copiar, reproducir, modificar, distribuir o
+              utilizar con fines comerciales cualquier elemento del sitio sin
+              autorización expresa y por escrito de ThingGo.
+            </p>
+            <p>
+              Las personas usuarias que ofrezcan objetos en arriendo deberán
+              contar con todos los derechos necesarios para publicarlos. ThingGo
+              no se responsabiliza por infracciones de derechos de propiedad
+              intelectual cometidas por terceros a través de publicaciones.
+            </p>
+          </li>
+
+          <li>
+            <h4>Indemnidad</h4>
+            <p>
+              Las Personas Usuarias se comprometen a mantener indemne a ThingGo
+              SpA, sus representantes y colaboradores frente a cualquier
+              reclamo, demanda o acción legal derivada de actividades realizadas
+              dentro de la plataforma que generen perjuicios a terceros, otros
+              usuarios o la propia empresa.
+            </p>
+            <p>
+              Esto incluye los casos en que el conflicto se origine por
+              publicaciones, incumplimientos en devoluciones, daños en objetos,
+              uso indebido de garantías o cualquier otro hecho atribuible a las
+              partes intervinientes en la operación.
+            </p>
+            <p>
+              ThingGo podrá ejercer compensaciones, retenciones o cualquier otra
+              medida razonable para mitigar daños o pérdidas derivadas de dichos
+              conflictos, según el marco legal vigente.
+            </p>
+          </li>
+        </ol>
+      </div>
+    </main>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      const track = document.getElementById("carouselTrack");
+      const scrollAmount = 220; // Ajusta esto al ancho de tus tarjetas
+
+      function scrollCarousel(direction) {
+        track.scrollBy({ left: scrollAmount * direction, behavior: "smooth" });
+      }
+    </script>
+    <footer class="main-footer">
+      <div class="footer-content">
+        <div class="footer-section logo-section">
+          <img src="./assets/img/thinggov_verde.svg" alt="ThingGo Logo" />
+          <p>Comparte. Ahorra. Reutiliza.</p>
+        </div>
+
+        <div class="footer-section links-section">
+          <h4>Enlaces útiles</h4>
+          <ul>
+            <li>
+              <a href="./007_terminos y condiciones.html"
+                >Términos y condiciones</a
+              >
+            </li>
+            <li><a href="#">Aviso de privacidad</a></li>
+            <li><a href="./quienes_somos.html">Sobre ThingGo</a></li>
+            <li><a href="#">Centro de ayuda</a></li>
+            <li><a href="#">Cómo funciona</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section contact-section">
+          <h4>Contacto</h4>
+          <p>Email: contacto@thinggo.cl</p>
+          <p>WhatsApp: +56 9 1234 5678</p>
+        </div>
+
+        <div class="footer-section social-section">
+          <h4>Síguenos</h4>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-x-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 ThingGo. Todos los derechos reservados.</p>
+      </div>
+    </footer>
+
+    <!-- Font Awesome CDN (solo una vez en tu HTML) -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <!-- fondo que se mueve -->
+    <script>
+      const banner = document.querySelector(".hero-banner");
+      const images = [
+        "./assets/img/fondo_naturaleza_1.jpg",
+        "./assets/img/fondo_naturaleza_2.jpg",
+        "./assets/img/fondo_naturaleza_3.jpg",
+      ];
+
+      let index = 0;
+
+      function updateBanner() {
+        banner.style.backgroundImage = `url('${images[index]}')`;
+        index = (index + 1) % images.length;
+      }
+
+      updateBanner(); // imagen inicial
+      setInterval(updateBanner, 5000); // cada 5 segundos
+    </script>
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const loginBtn = document.getElementById("loginBtn");
+        const registerBtn = document.getElementById("registerBtn");
+        const welcomeUser = document.getElementById("welcomeUser");
+        const logoutBtn = document.getElementById("logoutBtn");
+
+        // Función para mostrar u ocultar elementos según login
+        function checkLoginStatus() {
+          const loggedIn = localStorage.getItem("logueado");
+          if (loggedIn === "true") {
+            loginBtn.classList.add("d-none");
+            registerBtn.classList.add("d-none");
+            welcomeUser.classList.remove("d-none");
+            logoutBtn.classList.remove("d-none");
+          } else {
+            loginBtn.classList.remove("d-none");
+            registerBtn.classList.remove("d-none");
+            welcomeUser.classList.add("d-none");
+            logoutBtn.classList.add("d-none");
+          }
+        }
+
+        // Simular "iniciar sesión" al entrar desde login.html
+        if (window.location.pathname.includes("login.html")) {
+          // Simular que inicia sesión (puedes ponerlo tras un botón en login.html también)
+          localStorage.setItem("logueado", "true");
+          window.location.href = "index.html"; // redirige al home
+        }
+
+        // Cerrar sesión
+        logoutBtn.addEventListener("click", function () {
+          localStorage.removeItem("logueado");
+          checkLoginStatus();
+        });
+
+        // Revisar estado al cargar la página
+        checkLoginStatus();
+      });
+    </script>
+  </body>
+</html>

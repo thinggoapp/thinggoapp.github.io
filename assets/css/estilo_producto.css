@@ -1,0 +1,379 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "roboto", sans-serif;
+}
+/* === Navbar y submenú === */
+/* === Colores de navbar y submenú === */
+.navbar,
+.submenu-nav {
+  background-color: #1D1D1B !important;
+}
+
+/* Enlaces, logo y texto de la navbar */
+.navbar .navbar-brand,
+.navbar .nav-link,
+#loginBtn,
+#welcomeUser,
+#logoutBtn,
+.submenu-link {
+  color: #ffffff !important;
+}
+
+/* Botón hamburguesa (icono) */
+.navbar-dark .navbar-toggler-icon {
+  filter: invert(64%) sepia(80%) saturate(746%) hue-rotate(70deg) brightness(94%) contrast(90%);
+}
+
+/* Botones */
+.btn-success {
+  background-color: #5CBC24 !important;
+  border-color:  #5CBC24 !important;
+}
+.btn-outline-success {
+  color:          #5CBC24 !important;
+  border-color:   #5CBC24 !important;
+}
+
+/* Placeholder de la búsqueda (opcional) */
+.form-control::placeholder {
+  color: #5CBC24;
+  opacity: 0.7;
+}
+
+/* ==== Restauro layout y comportamiento del submenú ==== */
+.submenu-nav {
+  /* ya tienes fondo, sólo quito el text-align centrado */
+  text-align: initial;
+}
+
+.submenu-container {
+  display: flex !important;
+  justify-content: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.submenu-link {
+  color: #5CBC24 !important;
+  text-decoration: none !important;    /* quita subrayado */
+  white-space: nowrap;
+  font-weight: 600;
+}
+
+.submenu-link:hover {
+  text-decoration: underline !important;  /* sólo al hover */
+}
+/* ==== Search input: borde y texto negros ==== */
+.form-control {
+  border: 1px solid #000 !important;       /* borde negro */
+  color: #000 !important;                  /* texto real en negro */
+}
+
+/* placeholder en negro, plenamente opaco */
+.form-control::placeholder {
+  color: #000 !important;
+  opacity: 1 !important;
+}
+
+/* quitar el resplandor azul al hacer focus y mantener el borde negro */
+.form-control:focus {
+  box-shadow: none !important;
+  border-color: #000 !important;
+}
+/* === Forzar fondo #1D1D1B en todo lo que tenga bg-dark === */
+.bg-dark,
+.navbar.bg-dark,
+.submenu-nav {
+  background-color: #1D1D1B !important;
+  background-image: none !important; /* elimina cualquier degradado o imagen */
+}
+/* En pantallas pequeñas: scroll horizontal en vez de wrap */
+@media (max-width: 768px) {
+  .submenu-container {
+    justify-content: start;
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    padding-bottom: 0.5rem;
+  }
+
+  .submenu-link {
+    flex: 0 0 auto;
+    padding: 0 0.5rem;
+  }
+}
+
+
+
+
+
+/* login*/
+.login-section {
+  background-color: #ffe600; /* amarillo branding */
+  min-height: 100vh;
+  padding: 2rem 0;
+}
+
+.login-card {
+  max-width: 400px;
+  width: 90%;
+  border-radius: 12px;
+}
+
+/* footer*/
+.main-footer {
+  background-color: #1D1D1B;
+  color: white;
+  padding: 40px 20px 20px;
+  font-size: 14px;
+}
+
+.footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-section {
+  flex: 1 1 200px;
+}
+
+.logo-section img {
+  width: 140px;
+  margin-bottom: 10px;
+}
+
+.links-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.links-section a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.links-section a:hover {
+  text-decoration: underline;
+}
+
+.contact-section p,
+.links-section li {
+  margin: 6px 0;
+}
+
+.social-icons {
+  display: flex;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.social-icons a {
+  color: white;
+  font-size: 20px;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding-top: 20px;
+  border-top: 1px solid #333;
+  margin-top: 30px;
+  font-size: 12px;
+}
+.logo-section a {
+  display: inline-block;
+  margin-bottom: 10px;
+}
+/* detalle producto */
+.contenedor-detalle {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr 1fr;
+  gap: 2rem;
+  margin: 2rem auto;
+  max-width: 1200px;
+}
+
+.detalle-galeria img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.detalle-info h2 {
+  margin-bottom: 0.5rem;
+}
+
+.detalle-reserva {
+  background-color: #f9f9f9;
+  padding: 1.5rem;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+}
+
+.precio-dia {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #28a745;
+}
+
+.fechas-reserva label {
+  display: block;
+  margin-top: 1rem;
+  font-weight: bold;
+}
+
+.fechas-reserva input[type="date"] {
+  width: 100%;
+  padding: 0.5rem;
+  margin-top: 0.3rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.total {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #0a730a;
+  margin-top: 1rem;
+}
+
+.detalle-reserva button {
+  background-color: #ffd700;
+  color: black;
+  border: none;
+  padding: 12px 20px;
+  font-weight: bold;
+  margin-top: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.detalle-reserva button:hover {
+  background-color: #f5c400;
+}
+.detalle-costos p {
+  margin: 5px 0;
+  font-size: 1rem;
+}
+
+.total-final {
+  font-size: 1.2rem;
+  color: #0a730a;
+  font-weight: bold;
+  margin-top: 10px;
+}
+/* imagenes de galaría interactiva*/
+.galeria-container {
+  display: flex;
+  gap: 1rem;
+}
+
+.miniaturas {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.miniaturas img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  cursor: pointer;
+  border: 2px solid transparent;
+  border-radius: 6px;
+  transition: border 0.2s;
+}
+
+.miniaturas img:hover {
+  border-color: #28a745;
+}
+
+.imagen-principal img {
+  width: 350px;
+  height: auto;
+  border-radius: 10px;
+  object-fit: contain;
+}
+.galeria-container {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.miniaturas {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  max-height: 350px;
+  overflow: hidden;
+}
+
+.miniatura {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 6px;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: border 0.2s;
+}
+
+.miniatura:hover {
+  border-color: #28a745;
+}
+
+.miniatura-extra {
+  width: 60px;
+  height: 60px;
+  background-color: #f0f0f0;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  color: #007bff;
+  border: 1px solid #ccc;
+  cursor: default;
+}
+
+.imagen-principal img {
+  width: 350px;
+  height: auto;
+  max-height: 350px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+/* arrendador detalle */
+.arrendador-wrapper {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin-top: 2rem;
+}
+
+.arrendador-detalle {
+  display: flex;
+  gap: 1rem;
+  width: 100%;
+  max-width: 900px; /* opcional para limitar el ancho */
+  align-items: flex-start;
+  padding: 1rem;
+  box-sizing: border-box;
+}
+
+.foto-arrendador {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid #ccc;
+}
+
+.datos-arrendador p {
+  margin: 0.3rem 0;
+  font-size: 1rem;
+}

@@ -1,0 +1,262 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "roboto", sans-serif;
+}
+/* nav*/
+
+/* En pantallas pequeñas: scroll horizontal en vez de wrap */
+@media (max-width: 768px) {
+  .submenu-container {
+    justify-content: start;
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    padding-bottom: 0.5rem;
+  }
+
+  .submenu-link {
+    flex: 0 0 auto;
+    padding: 0 0.5rem;
+  }
+}
+/* === Navbar y submenú === */
+/* === Colores de navbar y submenú === */
+.navbar,
+.submenu-nav {
+  background-color: #1D1D1B !important;
+}
+
+/* Enlaces, logo y texto de la navbar */
+.navbar .navbar-brand,
+.navbar .nav-link,
+#loginBtn,
+#welcomeUser,
+#logoutBtn,
+.submenu-link {
+  color: #ffffff !important;
+}
+
+/* Botón hamburguesa (icono) */
+.navbar-dark .navbar-toggler-icon {
+  filter: invert(64%) sepia(80%) saturate(746%) hue-rotate(70deg) brightness(94%) contrast(90%);
+}
+
+/* Botones */
+.btn-success {
+  background-color: #5CBC24 !important;
+  border-color:  #5CBC24 !important;
+}
+.btn-outline-success {
+  color:          #5CBC24 !important;
+  border-color:   #5CBC24 !important;
+}
+
+/* Placeholder de la búsqueda (opcional) */
+.form-control::placeholder {
+  color: #5CBC24;
+  opacity: 0.7;
+}
+
+/* ==== Restauro layout y comportamiento del submenú ==== */
+.submenu-nav {
+  /* ya tienes fondo, sólo quito el text-align centrado */
+  text-align: initial;
+}
+
+.submenu-container {
+  display: flex !important;
+  justify-content: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.submenu-link {
+  color: #5CBC24 !important;
+  text-decoration: none !important;    /* quita subrayado */
+  white-space: nowrap;
+  font-weight: 600;
+}
+
+.submenu-link:hover {
+  text-decoration: underline !important;  /* sólo al hover */
+}
+/* ==== Search input: borde y texto negros ==== */
+.form-control {
+  border: 1px solid #000 !important;       /* borde negro */
+  color: #000 !important;                  /* texto real en negro */
+}
+
+/* placeholder en negro, plenamente opaco */
+.form-control::placeholder {
+  color: #000 !important;
+  opacity: 1 !important;
+}
+
+/* quitar el resplandor azul al hacer focus y mantener el borde negro */
+.form-control:focus {
+  box-shadow: none !important;
+  border-color: #000 !important;
+}
+/* === Forzar fondo #1D1D1B en todo lo que tenga bg-dark === */
+.bg-dark,
+.navbar.bg-dark,
+.submenu-nav {
+  background-color: #1D1D1B !important;
+  background-image: none !important; /* elimina cualquier degradado o imagen */
+}
+
+
+/* footer*/
+.main-footer {
+  background-color: #1D1D1B !important;
+  color: white;
+  padding: 40px 20px 20px;
+  font-size: 14px;
+}
+
+.footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-section {
+  flex: 1 1 200px;
+}
+
+.logo-section img {
+  width: 140px;
+  margin-bottom: 10px;
+}
+
+.links-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.links-section a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.links-section a:hover {
+  text-decoration: underline;
+}
+
+.contact-section p,
+.links-section li {
+  margin: 6px 0;
+}
+
+.social-icons {
+  display: flex;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.social-icons a {
+  color: white;
+  font-size: 20px;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding-top: 20px;
+  border-top: 1px solid #333;
+  margin-top: 30px;
+  font-size: 12px;
+}
+.logo-section a {
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+/* Reset básico y tipografía */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Roboto", sans-serif;
+  background-color: #f0f0f5;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Contenedor principal */
+.main-contenido {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+/* Título de página */
+.page-title {
+  font-size: 1.75rem;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #1D1D1B;
+}
+
+/* Tarjeta de términos */
+.card-terms {
+  background-color: #fff;
+  border-radius: 8px;
+  padding: 2rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* Versión */
+.card-terms .version {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 1rem;
+}
+
+/* Subtítulo dentro de la tarjeta */
+.card-terms .subtitle {
+  font-size: 1.25rem;
+  font-weight: 500;
+  margin-bottom: 1rem;
+  color: #1D1D1B;
+}
+
+/* Párrafo descriptivo */
+.card-terms p {
+  margin-bottom: 1rem;
+}
+
+/* Lista de puntos */
+.terms-list {
+  list-style-type: disc;
+  margin-left: 1.5rem;
+}
+.terms-list li {
+  margin-bottom: 0.75rem;
+}
+
+/* Tiempo (fecha) opcionalmente se estiliza */
+time {
+  font-style: normal;
+  font-weight: 500;
+}
+/* Asegura que el main tenga algo de padding general */
+.main-contenido {
+  padding: 2rem 1rem;
+}
+
+/* Centrar y limitar el ancho de la tarjeta */
+.card-terms {
+  max-width: 800px;          /* ancho máximo del cuadro */
+  margin: 1.5rem auto;       /* centrar horizontal y separar arriba/abajo */
+  background-color: #fff;    /* mantén el fondo blanco */
+  border-radius: 8px;        /* esquinas redondeadas */
+  padding: 2rem;             /* espacio interior */
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
